@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|solutionrelative:webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A17DAA5-4F8F-4A80-AF1C-95F6E5B1E714}|WritersClub.Infrastructure.EFCore\\WritersClub.Infrastructure.EFCore.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.infrastructure.efcore\\repositories\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A17DAA5-4F8F-4A80-AF1C-95F6E5B1E714}|WritersClub.Infrastructure.EFCore\\WritersClub.Infrastructure.EFCore.csproj|solutionrelative:writersclub.infrastructure.efcore\\repositories\\postrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E03DC8-3F7B-4E16-84AE-5C10BBF11768}|WritersClub.Application.AppService\\WritersClub.Application.AppService.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.application.appservice\\postappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E03DC8-3F7B-4E16-84AE-5C10BBF11768}|WritersClub.Application.AppService\\WritersClub.Application.AppService.csproj|solutionrelative:writersclub.application.appservice\\postappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|solutionrelative:webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.domain.core\\dto\\postfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|solutionrelative:writersclub.domain.core\\dto\\postfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.domain.core\\contracts\\appservice\\ipostappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|solutionrelative:writersclub.domain.core\\contracts\\appservice\\ipostappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFD9B100-1214-48EE-B7DA-AA2438FA0D34}|WritersClub.Domain.Service.Service\\WritersClub.Domain.Service.Service.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.domain.service.service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFD9B100-1214-48EE-B7DA-AA2438FA0D34}|WritersClub.Domain.Service.Service\\WritersClub.Domain.Service.Service.csproj|solutionrelative:writersclub.domain.service.service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.domain.core\\contracts\\service\\ipostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|solutionrelative:writersclub.domain.core\\contracts\\service\\ipostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\writersclub.domain.core\\contracts\\repository\\ipostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52F8670-9E77-43CF-8E28-0C0A855E1747}|WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj|solutionrelative:writersclub.domain.core\\contracts\\repository\\ipostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|c:\\users\\lenovo\\desktop\\c#\\hw21\\writersclub\\webapplication1\\views\\post\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAE52ED6-C39D-46AB-A978-E0D1B940883E}|WebApplication1\\WritersClub.UI.csproj|solutionrelative:webapplication1\\views\\post\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:04:13.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAFEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T09:04:07.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Views\\Post\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Post\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WebApplication1\\Views\\Post\\Details.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Post\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T09:04:02.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PostAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Application.AppService\\PostAppService.cs",
+              "RelativeDocumentMoniker": "WritersClub.Application.AppService\\PostAppService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Application.AppService\\PostAppService.cs",
+              "RelativeToolTip": "WritersClub.Application.AppService\\PostAppService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwCYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:03:14.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPostAppService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\AppService\\IPostAppService.cs",
+              "RelativeDocumentMoniker": "WritersClub.Domain.Core\\Contracts\\AppService\\IPostAppService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\AppService\\IPostAppService.cs*",
+              "RelativeToolTip": "WritersClub.Domain.Core\\Contracts\\AppService\\IPostAppService.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:03:03.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Service.Service\\PostService.cs",
+              "RelativeDocumentMoniker": "WritersClub.Domain.Service.Service\\PostService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Service.Service\\PostService.cs*",
+              "RelativeToolTip": "WritersClub.Domain.Service.Service\\PostService.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:02:35.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPostService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\Service\\IPostService.cs",
+              "RelativeDocumentMoniker": "WritersClub.Domain.Core\\Contracts\\Service\\IPostService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\Service\\IPostService.cs*",
+              "RelativeToolTip": "WritersClub.Domain.Core\\Contracts\\Service\\IPostService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:02:04.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\Repository\\IPostRepository.cs",
+              "RelativeDocumentMoniker": "WritersClub.Domain.Core\\Contracts\\Repository\\IPostRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Contracts\\Repository\\IPostRepository.cs",
+              "RelativeToolTip": "WritersClub.Domain.Core\\Contracts\\Repository\\IPostRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:50:16.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Infrastructure.EFCore\\Repositories\\PostRepository.cs",
+              "RelativeDocumentMoniker": "WritersClub.Infrastructure.EFCore\\Repositories\\PostRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Infrastructure.EFCore\\Repositories\\PostRepository.cs",
+              "RelativeToolTip": "WritersClub.Infrastructure.EFCore\\Repositories\\PostRepository.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAiwGwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:44:47.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PostFilterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Dto\\PostFilterDto.cs",
+              "RelativeDocumentMoniker": "WritersClub.Domain.Core\\Dto\\PostFilterDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\Dto\\PostFilterDto.cs",
+              "RelativeToolTip": "WritersClub.Domain.Core\\Dto\\PostFilterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:43:44.528Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "WritersClub.Application.AppService/1.0.0": {
+        "dependencies": {
+          "WritersClub.Domain.Core": "1.0.0",
+          "WritersClub.Domain.Service.Service": "1.0.0"
+        },
+        "runtime": {
+          "WritersClub.Application.AppService.dll": {}
+        }
+      },
+      "WritersClub.Domain.Core/1.0.0": {
+        "runtime": {
+          "WritersClub.Domain.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "WritersClub.Domain.Service.Service/1.0.0": {
+        "dependencies": {
+          "WritersClub.Domain.Core": "1.0.0"
+        },
+        "runtime": {
+          "WritersClub.Domain.Service.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WritersClub.Application.AppService/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WritersClub.Domain.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WritersClub.Domain.Service.Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

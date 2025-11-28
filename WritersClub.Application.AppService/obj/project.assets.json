@@ -1,0 +1,125 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "WritersClub.Domain.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/WritersClub.Domain.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WritersClub.Domain.Core.dll": {}
+        }
+      },
+      "WritersClub.Domain.Service.Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "WritersClub.Domain.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/WritersClub.Domain.Service.Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WritersClub.Domain.Service.Service.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WritersClub.Domain.Core/1.0.0": {
+      "type": "project",
+      "path": "../WritersClub.Domain.Core/WritersClub.Domain.Core.csproj",
+      "msbuildProject": "../WritersClub.Domain.Core/WritersClub.Domain.Core.csproj"
+    },
+    "WritersClub.Domain.Service.Service/1.0.0": {
+      "type": "project",
+      "path": "../WritersClub.Domain.Service.Service/WritersClub.Domain.Service.Service.csproj",
+      "msbuildProject": "../WritersClub.Domain.Service.Service/WritersClub.Domain.Service.Service.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "WritersClub.Domain.Core >= 1.0.0",
+      "WritersClub.Domain.Service.Service >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Lenovo\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Application.AppService\\WritersClub.Application.AppService.csproj",
+      "projectName": "WritersClub.Application.AppService",
+      "projectPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Application.AppService\\WritersClub.Application.AppService.csproj",
+      "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Application.AppService\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Lenovo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj": {
+              "projectPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Core\\WritersClub.Domain.Core.csproj"
+            },
+            "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Service.Service\\WritersClub.Domain.Service.Service.csproj": {
+              "projectPath": "C:\\Users\\Lenovo\\Desktop\\c#\\hw21\\WritersClub\\WritersClub.Domain.Service.Service\\WritersClub.Domain.Service.Service.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

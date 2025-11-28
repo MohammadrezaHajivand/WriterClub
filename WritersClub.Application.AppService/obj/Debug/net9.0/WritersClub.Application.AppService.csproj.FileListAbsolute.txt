@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Application.AppService.deps.json
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Application.AppService.pdb
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Domain.Core.dll
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Domain.Service.Service.dll
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Domain.Core.pdb
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\bin\Debug\net9.0\WritersClub.Domain.Service.Service.pdb
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersC.0744AB47.Up2Date
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\refint\WritersClub.Application.AppService.dll
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\WritersClub.Application.AppService.pdb
+C:\Users\Lenovo\Desktop\c#\hw21\WritersClub\WritersClub.Application.AppService\obj\Debug\net9.0\ref\WritersClub.Application.AppService.dll

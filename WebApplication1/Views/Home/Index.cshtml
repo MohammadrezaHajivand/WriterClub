@@ -1,0 +1,82 @@
+﻿@using WritersClub.UI.Models
+@model HomePageViewModel
+
+@{
+    ViewData["Title"] = "All Posts";
+}
+
+<h2 style="color:#003366;">All Posts</h2>
+
+@if (Model?.Posts != null && Model.Posts.Any())
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Content</th>
+                <th>Created At</th>
+                <th>Writer</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var post in Model.Posts)
+            {
+                <tr>
+                    <td>
+                        <a href="@Url.Action("Details", "Post", new { id = post.Id })">
+                            @post.Title
+                        </a>
+                    </td>
+                    <td>@post.Category.Title</td>
+                    <td>@post.Description</td>
+                    <td>@post.CreatedAt.ToString("yyyy/MM/dd HH:mm")</td>
+                    <td>@post.Writer.FullName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        color: #003366;
+        margin-bottom: 20px;
+    }
+
+    .post-table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #003366;
+    }
+
+        .post-table th {
+            background-color: #003366;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .post-table td {
+            border: 1px solid #003366;
+            padding: 10px;
+            color: #000000;
+        }
+
+        .post-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .post-table tr:hover {
+            background-color: #e6f0ff;
+        }
+</style>
